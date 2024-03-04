@@ -3,13 +3,13 @@
   "version": "1.0.0",
   "main": "index.js",
   "scripts": {
-    "start": "vite",
-    "build": "vite build",
+    "start": "node init && vite",
+    "build": "node init && vite build",
     "preview": "vite preview",
     "lint": "eslint --ext .js,.jsx \"src/\""
   },
   "author": {
-    "name": "Niko Köbler",
+    "name": "Niko K\u00f6bler",
     "email": "niko@n-k.de",
     "url": "https://www.n-k.de"
   },
@@ -27,7 +27,7 @@
   },
   "dependencies": {
     "axios": "^1.4.0",
-    "keycloak-js": "^22.0.1",
+    "keycloak-js": "^24.0.0",
     "react": "^18.2.0",
     "react-dom": "^18.2.0",
     "react-redux": "^8.1.2",
